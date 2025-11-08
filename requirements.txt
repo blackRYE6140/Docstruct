@@ -1,0 +1,6 @@
+flask
+fpdf
+pdfplumber
+matplotlib
+pytest
+pandas
